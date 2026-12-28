@@ -1,0 +1,70 @@
+identity:
+  name: find_face_shape
+  author: howattractiveami
+  label:
+    en_US: "Find a face shape"
+description:
+  human:
+    en_US: "Find the closest of 6 face shapes from 3 answers about the face, then give haircuts and glasses for it."
+  llm: "Use this when someone wants to know their face shape. Ask them the 3 questions first. It never needs a photo."
+parameters:
+  - name: length
+    type: select
+    required: true
+    form: llm
+    label:
+      en_US: "Face length"
+    human_description:
+      en_US: "How long the face is compared with its width."
+    llm_description: "How long the face is compared with its width. One of: long = Clearly longer than it is wide; middle = A little longer than it is wide; short = About as long as it is wide."
+    options:
+      - value: "long"
+        label:
+          en_US: "Clearly longer than it is wide"
+      - value: "middle"
+        label:
+          en_US: "A little longer than it is wide"
+      - value: "short"
+        label:
+          en_US: "About as long as it is wide"
+  - name: widest
+    type: select
+    required: true
+    form: llm
+    label:
+      en_US: "Widest part"
+    human_description:
+      en_US: "Which part of the face is the widest."
+    llm_description: "Which part of the face is the widest. One of: forehead = The forehead; cheekbones = The cheekbones; even = They are about the same."
+    options:
+      - value: "forehead"
+        label:
+          en_US: "The forehead"
+      - value: "cheekbones"
+        label:
+          en_US: "The cheekbones"
+      - value: "even"
+        label:
+          en_US: "They are about the same"
+  - name: jaw
+    type: select
+    required: true
+    form: llm
+    label:
+      en_US: "Jaw"
+    human_description:
+      en_US: "What the jaw looks like."
+    llm_description: "What the jaw looks like. One of: pointed = Narrow, with a slim chin; angular = Broad, with clear corners; soft = Soft and rounded."
+    options:
+      - value: "pointed"
+        label:
+          en_US: "Narrow, with a slim chin"
+      - value: "angular"
+        label:
+          en_US: "Broad, with clear corners"
+      - value: "soft"
+        label:
+          en_US: "Soft and rounded"
+extra:
+  python:
+    source: tools/find_face_shape.py

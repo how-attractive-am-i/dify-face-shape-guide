@@ -1,0 +1,503 @@
+{
+  "name": "Face Shape Guide",
+  "tagline": "Answer 3 short questions to find a face shape. Then see haircuts and glasses that suit it.",
+  "ask": "Find your face shape",
+  "how": "Look in a mirror, face straight on, with your hair pulled back.",
+  "questions": [
+    {
+      "id": "length",
+      "text": "How long is your face?",
+      "answers": {
+        "long": "Clearly longer than it is wide",
+        "middle": "A little longer than it is wide",
+        "short": "About as long as it is wide"
+      }
+    },
+    {
+      "id": "widest",
+      "text": "Which part looks the widest?",
+      "answers": {
+        "forehead": "The forehead",
+        "cheekbones": "The cheekbones",
+        "even": "They are about the same"
+      }
+    },
+    {
+      "id": "jaw",
+      "text": "What does your jaw look like?",
+      "answers": {
+        "pointed": "Narrow, with a slim chin",
+        "angular": "Broad, with clear corners",
+        "soft": "Soft and rounded"
+      }
+    }
+  ],
+  "answer": "Your answers are closest to this shape:",
+  "browse": "Or choose a shape",
+  "women": "Haircuts for women",
+  "men": "Haircuts for men",
+  "glasses": "Glasses",
+  "share": "Among adults, about {women} in 100 women and {men} in 100 men have this shape.",
+  "note": "These are common ideas, not rules. Many faces are close to 2 shapes.",
+  "credit": "Guide by How Attractive Am I",
+  "site": "https://howattractiveami.org",
+  "page": "https://howattractiveami.org/face-shape-detector",
+  "source": "Shares counted from 7,351 photos of adults aged 20 to 59 in the FairFace photo set (Kärkkäinen and Joo 2021).",
+  "paths": {
+    "long-forehead-pointed": "heart",
+    "long-forehead-angular": "long",
+    "long-forehead-soft": "heart",
+    "long-cheekbones-pointed": "diamond",
+    "long-cheekbones-angular": "long",
+    "long-cheekbones-soft": "long",
+    "long-even-pointed": "long",
+    "long-even-angular": "long",
+    "long-even-soft": "long",
+    "middle-forehead-pointed": "heart",
+    "middle-forehead-angular": "square",
+    "middle-forehead-soft": "heart",
+    "middle-cheekbones-pointed": "diamond",
+    "middle-cheekbones-angular": "square",
+    "middle-cheekbones-soft": "oval",
+    "middle-even-pointed": "oval",
+    "middle-even-angular": "square",
+    "middle-even-soft": "oval",
+    "short-forehead-pointed": "heart",
+    "short-forehead-angular": "square",
+    "short-forehead-soft": "heart",
+    "short-cheekbones-pointed": "diamond",
+    "short-cheekbones-angular": "square",
+    "short-cheekbones-soft": "round",
+    "short-even-pointed": "oval",
+    "short-even-angular": "square",
+    "short-even-soft": "round"
+  },
+  "shapes": [
+    {
+      "id": "oval",
+      "name": "Oval",
+      "looks": "A little longer than it is wide. It narrows gently to the chin.",
+      "hair": {
+        "women": "Most lengths and partings suit an oval face.",
+        "men": "Most cuts suit an oval face."
+      },
+      "glasses": "Most frame shapes suit an oval face. Pick frames about as wide as the face.",
+      "page": "https://howattractiveami.org/oval-face-shape",
+      "womenPer100": 33,
+      "menPer100": 22,
+      "womenByAge": {
+        "20-29": 34,
+        "30-39": 32,
+        "40-49": 30,
+        "50-59": 32
+      },
+      "menByAge": {
+        "20-29": 25,
+        "30-39": 22,
+        "40-49": 19,
+        "50-59": 20
+      },
+      "cuts": {
+        "women": [
+          {
+            "name": "Sleek lob, centre part",
+            "what": "A smooth long bob (lob) that ends at the collarbone, parted in the centre.",
+            "why": "Your proportions are balanced. This cut is chosen because many people wear it and it is easy to keep."
+          },
+          {
+            "name": "Long with curtain fringe",
+            "what": "Long hair with a curtain fringe (hair over the forehead). It parts in the middle and sweeps out to the cheekbones.",
+            "why": "Your proportions are balanced. This cut is chosen because many people wear it and it is easy to keep."
+          },
+          {
+            "name": "Long layers, centre part",
+            "what": "Long hair with layers through the lengths and a centre parting.",
+            "why": "Your proportions are balanced. This cut is chosen because many people wear it and it is easy to keep."
+          },
+          {
+            "name": "Long face-framing layers",
+            "what": "Long hair with shorter pieces from the chin down that curve in around the face.",
+            "why": "Your proportions are balanced. This cut is chosen because many people wear it and it is easy to keep."
+          }
+        ],
+        "men": [
+          {
+            "name": "Side part with taper",
+            "what": "Sides cut shorter towards the neck (tapered), and a neat top combed across from a side parting.",
+            "why": "Your proportions are balanced. This cut is chosen because many people wear it and it is easy to keep."
+          },
+          {
+            "name": "Crew cut",
+            "what": "Short and tidy, a little longer on top than at the sides.",
+            "why": "Your proportions are balanced. This cut is chosen because many people wear it and it is easy to keep."
+          },
+          {
+            "name": "Textured crop with fringe",
+            "what": "Short sides, with a textured top pushed forward into a short fringe (hair over the forehead).",
+            "why": "Your proportions are balanced. This cut is chosen because many people wear it and it is easy to keep."
+          },
+          {
+            "name": "Quiff with low fade",
+            "what": "Short faded sides, with the front brushed up and back for height.",
+            "why": "Your proportions are balanced. This cut is chosen because many people wear it and it is easy to keep."
+          }
+        ]
+      }
+    },
+    {
+      "id": "long",
+      "name": "Long (oblong)",
+      "looks": "Long for its width: longer than the other shapes.",
+      "hair": {
+        "women": "Try soft width at the sides, or a fringe. Avoid height on top.",
+        "men": "Keep some width at the sides, or try a fringe. Avoid height on top."
+      },
+      "glasses": "Try tall, wide frames. They make a long face look shorter.",
+      "page": "https://howattractiveami.org/oblong-face-shape",
+      "womenPer100": 13,
+      "menPer100": 13,
+      "womenByAge": {
+        "20-29": 14,
+        "30-39": 13,
+        "40-49": 13,
+        "50-59": 9
+      },
+      "menByAge": {
+        "20-29": 14,
+        "30-39": 13,
+        "40-49": 11,
+        "50-59": 12
+      },
+      "cuts": {
+        "women": [
+          {
+            "name": "Long loose waves, side part",
+            "what": "Long loose waves from cheek level down, with a side parting.",
+            "why": "It adds width at the sides. Stylists use this to balance a longer face."
+          },
+          {
+            "name": "Lob with side-swept fringe",
+            "what": "A collarbone-length bob with a long fringe (hair over the forehead) swept to one side.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Long with curtain fringe",
+            "what": "Long hair with a curtain fringe (hair over the forehead). It parts in the middle and sweeps out to the cheekbones.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Shoulder-length layers, side part",
+            "what": "Shoulder-length hair with soft layers and a side parting.",
+            "why": "It adds width at the sides. Stylists use this to balance a longer face."
+          }
+        ],
+        "men": [
+          {
+            "name": "Curtains, middle part",
+            "what": "Longer on top, parted in the middle and falling to each side.",
+            "why": "It adds width at the sides. Stylists use this to balance a longer face."
+          },
+          {
+            "name": "Scissor cut, fuller sides",
+            "what": "Cut with scissors and left fuller at the sides, with loose texture on top.",
+            "why": "It adds width at the sides. Stylists use this to balance a longer face."
+          },
+          {
+            "name": "Side-swept fringe",
+            "what": "A soft scissor cut, with the fringe swept across the forehead.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Medium layers, side swept",
+            "what": "Layers to the ear lobes with a soft fringe (hair over the forehead) swept to one side.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          }
+        ]
+      }
+    },
+    {
+      "id": "round",
+      "name": "Round",
+      "looks": "Short for its width, with a soft, full jaw and chin.",
+      "hair": {
+        "women": "Try long, straight lines. They add length.",
+        "men": "Keep the sides short, or add a little height on top. Both add length."
+      },
+      "glasses": "Try angular frames, a little wider than they are tall. They add clear lines.",
+      "page": "https://howattractiveami.org/round-face-shape",
+      "womenPer100": 21,
+      "menPer100": 19,
+      "womenByAge": {
+        "20-29": 21,
+        "30-39": 21,
+        "40-49": 21,
+        "50-59": 22
+      },
+      "menByAge": {
+        "20-29": 19,
+        "30-39": 21,
+        "40-49": 20,
+        "50-59": 15
+      },
+      "cuts": {
+        "women": [
+          {
+            "name": "Long sleek straight",
+            "what": "Long, smooth and straight, parted in the centre.",
+            "why": "Its long lines make a rounder face look longer."
+          },
+          {
+            "name": "Long layers, centre part",
+            "what": "Long hair with layers through the lengths and a centre parting.",
+            "why": "Its long lines make a rounder face look longer."
+          },
+          {
+            "name": "Sleek lob, centre part",
+            "what": "A smooth long bob (lob) that ends at the collarbone, parted in the centre.",
+            "why": "Its long lines make a rounder face look longer."
+          },
+          {
+            "name": "Long face-framing layers",
+            "what": "Long hair with shorter pieces from the chin down that curve in around the face.",
+            "why": "Its long lines make a rounder face look longer."
+          }
+        ],
+        "men": [
+          {
+            "name": "Quiff with low fade",
+            "what": "Short faded sides, with the front brushed up and back for height.",
+            "why": "It adds height on top. This draws the eye upwards and makes the face look longer."
+          },
+          {
+            "name": "Ivy League cut",
+            "what": "A crew cut left a little longer at the front and brushed lightly to one side.",
+            "why": "It keeps the sides close. Stylists use this to make a wider face look longer."
+          },
+          {
+            "name": "Side part with taper",
+            "what": "Sides cut shorter towards the neck (tapered), and a neat top combed across from a side parting.",
+            "why": "It keeps the sides close. Stylists use this to make a wider face look longer."
+          },
+          {
+            "name": "Crew cut",
+            "what": "Short and tidy, a little longer on top than at the sides.",
+            "why": "It keeps the sides close. Stylists use this to make a wider face look longer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "square",
+      "name": "Square",
+      "looks": "A broad jaw and chin, close to the width of the cheekbones.",
+      "hair": {
+        "women": "Try soft layers and waves. A blunt cut at the jaw makes it look wider.",
+        "men": "A strong jaw usually needs no softening. Try a side part or a little height on top."
+      },
+      "glasses": "Try round or oval frames. They balance straight lines.",
+      "page": "https://howattractiveami.org/square-face-shape",
+      "womenPer100": 17,
+      "menPer100": 42,
+      "womenByAge": {
+        "20-29": 15,
+        "30-39": 18,
+        "40-49": 21,
+        "50-59": 24
+      },
+      "menByAge": {
+        "20-29": 37,
+        "30-39": 40,
+        "40-49": 46,
+        "50-59": 50
+      },
+      "cuts": {
+        "women": [
+          {
+            "name": "Long loose waves, side part",
+            "what": "Long loose waves from cheek level down, with a side parting.",
+            "why": "Its soft lines around the jaw are a common choice to balance a wider jaw."
+          },
+          {
+            "name": "Shoulder-length layers, side part",
+            "what": "Shoulder-length hair with soft layers and a side parting.",
+            "why": "Its soft lines around the jaw are a common choice to balance a wider jaw."
+          },
+          {
+            "name": "Long with curtain fringe",
+            "what": "Long hair with a curtain fringe (hair over the forehead). It parts in the middle and sweeps out to the cheekbones.",
+            "why": "Its soft lines around the jaw are a common choice to balance a wider jaw."
+          },
+          {
+            "name": "Lob with side-swept fringe",
+            "what": "A collarbone-length bob with a long fringe (hair over the forehead) swept to one side.",
+            "why": "Its side line breaks up the width of the face."
+          }
+        ],
+        "men": [
+          {
+            "name": "Side part with taper",
+            "what": "Sides cut shorter towards the neck (tapered), and a neat top combed across from a side parting.",
+            "why": "Its side line breaks up the width of the face."
+          },
+          {
+            "name": "Quiff with low fade",
+            "what": "Short faded sides, with the front brushed up and back for height.",
+            "why": "It adds height on top. This draws the eye upwards and makes the face look longer."
+          },
+          {
+            "name": "Crew cut",
+            "what": "Short and tidy, a little longer on top than at the sides.",
+            "why": "It adds height on top. This draws the eye upwards and makes the face look longer."
+          },
+          {
+            "name": "Ivy League cut",
+            "what": "A crew cut left a little longer at the front and brushed lightly to one side.",
+            "why": "It adds height on top. This draws the eye upwards and makes the face look longer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "heart",
+      "name": "Heart",
+      "looks": "A wide forehead, a narrow jaw and a slim chin.",
+      "hair": {
+        "women": "Try fullness near the chin, or a side fringe.",
+        "men": "Try a fringe or a side part. Avoid a lot of height on top."
+      },
+      "glasses": "Try light frames, or frames that are heavier at the bottom.",
+      "page": "https://howattractiveami.org/heart-shaped-face",
+      "womenPer100": 8,
+      "menPer100": 2,
+      "womenByAge": {
+        "20-29": 10,
+        "30-39": 8,
+        "40-49": 6,
+        "50-59": 6
+      },
+      "menByAge": {
+        "20-29": 4,
+        "30-39": 2,
+        "40-49": 1,
+        "50-59": 2
+      },
+      "cuts": {
+        "women": [
+          {
+            "name": "Long loose waves, side part",
+            "what": "Long loose waves from cheek level down, with a side parting.",
+            "why": "It adds fullness near the chin. This balances a narrower lower face."
+          },
+          {
+            "name": "Lob with side-swept fringe",
+            "what": "A collarbone-length bob with a long fringe (hair over the forehead) swept to one side.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Long face-framing layers",
+            "what": "Long hair with shorter pieces from the chin down that curve in around the face.",
+            "why": "It adds fullness near the chin. This balances a narrower lower face."
+          },
+          {
+            "name": "Long with curtain fringe",
+            "what": "Long hair with a curtain fringe (hair over the forehead). It parts in the middle and sweeps out to the cheekbones.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          }
+        ],
+        "men": [
+          {
+            "name": "Textured crop with fringe",
+            "what": "Short sides, with a textured top pushed forward into a short fringe (hair over the forehead).",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Side part with taper",
+            "what": "Sides cut shorter towards the neck (tapered), and a neat top combed across from a side parting.",
+            "why": "Its side line breaks up the width of the face."
+          },
+          {
+            "name": "Scissor cut, fuller sides",
+            "what": "Cut with scissors and left fuller at the sides, with loose texture on top.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Curtains, middle part",
+            "what": "Longer on top, parted in the middle and falling to each side.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          }
+        ]
+      }
+    },
+    {
+      "id": "diamond",
+      "name": "Diamond",
+      "looks": "Widest at the cheekbones, with a narrower forehead and chin.",
+      "hair": {
+        "women": "Try a fringe, or some fullness near the chin.",
+        "men": "Keep the sides short. A short fringe also works."
+      },
+      "glasses": "Try oval frames with detail on the top edge.",
+      "page": "https://howattractiveami.org/diamond-face-shape",
+      "womenPer100": 8,
+      "menPer100": 2,
+      "womenByAge": {
+        "20-29": 8,
+        "30-39": 7,
+        "40-49": 9,
+        "50-59": 8
+      },
+      "menByAge": {
+        "20-29": 1,
+        "30-39": 2,
+        "40-49": 2,
+        "50-59": 1
+      },
+      "cuts": {
+        "women": [
+          {
+            "name": "Long with wispy full fringe",
+            "what": "Long hair with a light, wispy fringe (hair over the forehead) that reaches the brows.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Lob with side-swept fringe",
+            "what": "A collarbone-length bob with a long fringe (hair over the forehead) swept to one side.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Long face-framing layers",
+            "what": "Long hair with shorter pieces from the chin down that curve in around the face.",
+            "why": "It adds fullness near the chin. This balances a narrower lower face."
+          },
+          {
+            "name": "Long with curtain fringe",
+            "what": "Long hair with a curtain fringe (hair over the forehead). It parts in the middle and sweeps out to the cheekbones.",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          }
+        ],
+        "men": [
+          {
+            "name": "Textured crop with fringe",
+            "what": "Short sides, with a textured top pushed forward into a short fringe (hair over the forehead).",
+            "why": "It brings hair across the forehead. This makes the face look a little shorter and softens its upper third."
+          },
+          {
+            "name": "Quiff with low fade",
+            "what": "Short faded sides, with the front brushed up and back for height.",
+            "why": "It keeps the sides close. Stylists use this to make a wider face look longer."
+          },
+          {
+            "name": "Ivy League cut",
+            "what": "A crew cut left a little longer at the front and brushed lightly to one side.",
+            "why": "It keeps the sides close. Stylists use this to make a wider face look longer."
+          },
+          {
+            "name": "Crew cut",
+            "what": "Short and tidy, a little longer on top than at the sides.",
+            "why": "It keeps the sides close. Stylists use this to make a wider face look longer."
+          }
+        ]
+      }
+    }
+  ]
+}

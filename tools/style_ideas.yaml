@@ -1,0 +1,61 @@
+identity:
+  name: style_ideas
+  author: howattractiveami
+  label:
+    en_US: "Haircuts and glasses"
+description:
+  human:
+    en_US: "Haircuts and glasses for one face shape."
+  llm: "Use this when someone knows their face shape and asks for haircuts, hairstyles or glasses."
+parameters:
+  - name: shape
+    type: select
+    required: true
+    form: llm
+    label:
+      en_US: "Face shape"
+    human_description:
+      en_US: "One of the 6 face shapes."
+    llm_description: "One of the 6 face shapes. One of: oval = Oval; long = Long; round = Round; square = Square; heart = Heart; diamond = Diamond."
+    options:
+      - value: "oval"
+        label:
+          en_US: "Oval"
+      - value: "long"
+        label:
+          en_US: "Long"
+      - value: "round"
+        label:
+          en_US: "Round"
+      - value: "square"
+        label:
+          en_US: "Square"
+      - value: "heart"
+        label:
+          en_US: "Heart"
+      - value: "diamond"
+        label:
+          en_US: "Diamond"
+  - name: cuts_for
+    type: select
+    required: false
+    default: "both"
+    form: llm
+    label:
+      en_US: "Haircuts for"
+    human_description:
+      en_US: "Women, men or both."
+    llm_description: "Women, men or both. One of: both = Both; women = Women; men = Men."
+    options:
+      - value: "both"
+        label:
+          en_US: "Both"
+      - value: "women"
+        label:
+          en_US: "Women"
+      - value: "men"
+        label:
+          en_US: "Men"
+extra:
+  python:
+    source: tools/style_ideas.py

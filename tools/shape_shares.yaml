@@ -1,0 +1,39 @@
+identity:
+  name: shape_shares
+  author: howattractiveami
+  label:
+    en_US: "How common each shape is"
+description:
+  human:
+    en_US: "How many in 100 women and men have each face shape, for all adults or one age group."
+  llm: "Use this when someone asks how common a face shape is, or which shape is the most common."
+parameters:
+  - name: age
+    type: select
+    required: false
+    default: "all"
+    form: llm
+    label:
+      en_US: "Age group"
+    human_description:
+      en_US: "How old the faces look."
+    llm_description: "How old the faces look. One of: all = All adults, 20 to 59; 20-29 = 20 to 29; 30-39 = 30 to 39; 40-49 = 40 to 49; 50-59 = 50 to 59."
+    options:
+      - value: "all"
+        label:
+          en_US: "All adults, 20 to 59"
+      - value: "20-29"
+        label:
+          en_US: "20 to 29"
+      - value: "30-39"
+        label:
+          en_US: "30 to 39"
+      - value: "40-49"
+        label:
+          en_US: "40 to 49"
+      - value: "50-59"
+        label:
+          en_US: "50 to 59"
+extra:
+  python:
+    source: tools/shape_shares.py

@@ -1,0 +1,15 @@
+identity:
+  author: howattractiveami
+  name: face_shape_guide
+  label:
+    en_US: Face Shape Guide
+  description:
+    en_US: Face shapes, with haircuts, glasses and how common each shape is.
+  icon: icon.png
+tools:
+  - tools/find_face_shape.yaml
+  - tools/style_ideas.yaml
+  - tools/shape_shares.yaml
+extra:
+  python:
+    source: provider/face_shape_guide.py
